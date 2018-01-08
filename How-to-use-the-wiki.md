@@ -1,0 +1,1 @@
+Creating a wiki in Github is easy
