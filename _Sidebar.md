@@ -1,0 +1,1 @@
+[How to use the wiki](https://github.com/joostfunkekupper/sample-wiki/wiki/How-to-use-the-wiki)
